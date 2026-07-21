@@ -1,2 +1,2 @@
 # VeriLens
-une extension Navifateur qui aide les utilisateur a detceter les fake dans les media (video, audio , image)
+une extension Navigateur qui aide les utilisateurs a detceter les fakes dans les medias (videos, audios , images)
